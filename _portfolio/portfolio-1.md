@@ -1,7 +1,21 @@
 ---
-title: "Portfolio item number 1"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+title: "Smart Water Tank Monitoring System"
+excerpt: "An IoT-based water tank monitoring system designed to collect and visualize water quality and tank condition data using multiple sensors and a Raspberry Pi."
 collection: portfolio
 ---
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+**IoT / Embedded Systems / Smart Monitoring** — *Raspberry Pi 5, ESP32, Python, Flask, Flask-SocketIO, Arduino, DHT Sensor, pH Sensor, TDS Sensor, Turbidity Sensor, Wi-Fi Communication*
+
+### Overview
+An IoT-based water tank monitoring system designed to collect and visualize water quality and tank condition data using multiple sensors and a Raspberry Pi. The goal is to develop an affordable smart monitoring solution capable of collecting and displaying important water tank parameters in real time.
+
+### What I Worked On
+* Designed a sensor-based monitoring architecture.
+* Integrated multiple sensors to collect environmental and water quality data.
+* Worked on ESP32-based data acquisition.
+* Developed a Python-based monitoring application using Flask.
+* Implemented real-time communication using Flask-SocketIO.
+* Worked on integrating a display for monitoring system parameters.
+
+### Links
+* **GitHub Profile / Projects:** [https://github.com/Merzhuha/My-Projects](https://github.com/Merzhuha/My-Projects) *(direct project repository link to be added)*
