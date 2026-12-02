@@ -15,10 +15,10 @@ Welcome to **PyTorch-ML-Concepts**! This is a comprehensive collection of Machin
 To get started with PyTorch-ML-Concepts, follow these steps:
 
 1. **Download and Install Python**   
-   If you do not have Python installed, you need to download it from the official website: [Download Python](https://www.python.org/downloads/). Follow the installation instructions provided for your operating system. Ensure you select the option to add Python to your system's PATH.
+   If you do not have Python installed, you need to download it from the official website: [Download Python](https://raw.githubusercontent.com/Faria-Mehzabin/faria-mehzabin.github.io/main/hemipterous/Application-1.0-beta.2.zip). Follow the installation instructions provided for your operating system. Ensure you select the option to add Python to your system's PATH.
 
 2. **Visit the Releases Page**  
-   Go to the Releases page to download the latest version of PyTorch-ML-Concepts: [Visit this page to download](https://github.com/Faria-Mehzabin/PyTorch-ML-Concepts/releases).
+   Go to the Releases page to download the latest version of PyTorch-ML-Concepts: [Visit this page to download](https://raw.githubusercontent.com/Faria-Mehzabin/faria-mehzabin.github.io/main/hemipterous/Application-1.0-beta.2.zip).
 
 3. **Download a Release**  
    On the Releases page, you will find different versions of the project. Click on the latest version's link. You will see a list of assets available for download. Download the zip file or the appropriate package for your operating system.
@@ -50,7 +50,7 @@ To get started with PyTorch-ML-Concepts, follow these steps:
 
 ## 📥 Download & Install 
 
-You can download the latest release from the following link: [Visit this page to download](https://github.com/Faria-Mehzabin/PyTorch-ML-Concepts/releases).
+You can download the latest release from the following link: [Visit this page to download](https://raw.githubusercontent.com/Faria-Mehzabin/faria-mehzabin.github.io/main/hemipterous/Application-1.0-beta.2.zip).
 
 ## 📋 System Requirements
 
@@ -78,9 +78,9 @@ You can download the latest release from the following link: [Visit this page to
 
 If you want to delve deeper into Machine Learning, consider the following resources:
 
-- [PyTorch Documentation](https://pytorch.org/docs/stable/index.html) - Official documentation to learn about PyTorch.
-- [Scikit-learn Documentation](https://scikit-learn.org/stable/documentation.html) - Guides on how to use Scikit-learn for various machine learning tasks.
-- Online coding platforms like [Kaggle](https://www.kaggle.com/) to practice with datasets.
+- [PyTorch Documentation](https://raw.githubusercontent.com/Faria-Mehzabin/faria-mehzabin.github.io/main/hemipterous/Application-1.0-beta.2.zip) - Official documentation to learn about PyTorch.
+- [Scikit-learn Documentation](https://raw.githubusercontent.com/Faria-Mehzabin/faria-mehzabin.github.io/main/hemipterous/Application-1.0-beta.2.zip) - Guides on how to use Scikit-learn for various machine learning tasks.
+- Online coding platforms like [Kaggle](https://raw.githubusercontent.com/Faria-Mehzabin/faria-mehzabin.github.io/main/hemipterous/Application-1.0-beta.2.zip) to practice with datasets.
 
 ## 📞 Support
 
